@@ -1,0 +1,11 @@
+{
+  "name": "as",
+  "framework": "react",
+  "language": "javascript",
+  "buildCommand": "npm install && npm run build",
+  "startCommand": "npm start",
+  "domain": "asas",
+  "email": "2@gmail.com",
+  "secretKey": "imuii_583084c2f0dc139fbd9a184e8f62f73d57e61fe440a32b19ce61a9df45d269d3",
+  "repoUrl": "https://github.com/Lab-Sisjarkom-IMUII/asas-90317cde.git"
+}
